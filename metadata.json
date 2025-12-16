@@ -1,0 +1,5 @@
+{
+  "name": "MockupAI Studio",
+  "description": "Generate realistic product mockups from logos, edit images with AI, and create high-resolution visuals using Gemini models.",
+  "requestFramePermissions": []
+}
